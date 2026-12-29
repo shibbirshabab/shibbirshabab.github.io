@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Nunito', sans-serif;
+}
+
+body {
+    font-size: 18px;
+    line-height: 1.5;
+    color: #222222;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* cv page */
+/* the box around the whole CV */
+.cv {
+    max-width: 910px;
+    margin: 28px auto;
+    padding: 76px 70px 60px 72px;
+    border: 5px solid #222222;
+}
+
+/* the short line above the name */
+.cv-line {
+    width: 623px;
+    height: 3px;
+    margin-bottom: 28px;
+    border: 0;
+    border-radius: 2px;
+    background: #222222;
+}
+
+/* header styles */
+.cv-name {
+    font-size: 44px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+/* the job title and the section titles share the same green style */
+.cv-job,
+.section-title {
+    font-size: 22px;
+    font-weight: 400;
+    color: #000000;
+}
+
+.cv-job {
+    margin-top: 24px;
+}
+
+.cv-address {
+    margin-top: 28px;
+    font-style: normal; /* <address> is italic by default */
+    line-height: 1.45;
+}
+
+/* section styles */
+.cv-section {
+    margin-top: 44px;
+}
+
+.section-title {
+    margin-bottom: 18px;
+}
+
+/* item styles (one school or one job) */
+.cv-item + .cv-item {
+    margin-top: 36px;
+}
+
+.item-title {
+    font-size: 24px;
+    font-weight: 400;
+    color: #000000;
+}
+
+.item-date {
+    margin: 2px 0 14px 0;
+}
+
+.item-list {
+    padding-left: 20px;
+    margin-bottom: 14px;
+}
+
+.item-list li {
+    margin-bottom: 6px;
+}
